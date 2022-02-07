@@ -1,4 +1,4 @@
-Step 1 - Copy and paste `MOLPay.cs` into the project folder of your Xamarin iOS project. Right click on the project name in the Solution of Xamarin Studio, go to Add -> Add Files..., select MOLPay.cs and click Open.
+Step 1 - Copy and paste `MOLPay.cs` into the project folder of your Xamarin iOS project. Right click on the project name in the Solution of Xamarin Studio, go to Add -> Add Files..., select `MOLPay.cs` and click Open.
 
 Step 2 - Copy and paste `molpay-mobile-xdk-www` folder (can be separately downloaded at https://github.com/RazerMS/rms-mobile-xdk-www) into the Content\ folder of your Xamarin iOS project. Right click on the Resources\ folder in the Solution of Xamarin Studio, go to Add -> Add Existing Folder..., select `molpay-mobile-xdk-www` folder and click Open. 
     
